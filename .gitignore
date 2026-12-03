@@ -1,0 +1,27 @@
+# Archivos generados y configuración local
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.log
+
+# Datos privados y configuración secreta
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Documentación y entregables (este repositorio contiene solo el proyecto)
+/Documentacion/
+/README.md
+*.zip
+*.pdf
+*.ppt
+*.pptx
